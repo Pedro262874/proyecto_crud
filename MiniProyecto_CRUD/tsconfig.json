@@ -15,5 +15,5 @@
     "allowImportingTsExtensions": true,
     "resolveJsonModule": true
   },
-  "include": ["MiniProyecto_CRUD/src"]
+  "include": ["src"]
 }

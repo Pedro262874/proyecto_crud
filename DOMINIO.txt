@@ -1,0 +1,17 @@
+DOMINIO: Grupos de música (rock español)
+
+Interface: Grupo (MiniProyecto_CRUD/src/tipos.ts)
+Datos iniciales: MiniProyecto_CRUD/src/datos/grupos.json
+
+CAMPOS Y TIPOS UTILIZADOS
+
+Campo       Tipo       Control en el formulario
+---------   --------   ---------------------------------
+id          number     (no se edita, lo asigna la app)
+nombre      string     input de texto
+ciudad      string     input de texto
+anioDebut   number     input numérico (type="number")
+estilo      string     select
+activo      boolean    checkbox
+discos      string[]   input de texto (separados por comas)
+notas       string     textarea
