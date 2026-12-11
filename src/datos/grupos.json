@@ -1,0 +1,84 @@
+{
+  "grupos": [
+    {
+      "id": 1,
+      "nombre": "Extremoduro",
+      "ciudad": "Plasencia",
+      "anioDebut": 1989,
+      "estilo": "rock urbano",
+      "activo": false,
+      "discos": ["Agila", "La ley innata", "Deltoya"],
+      "notas": "Grupo de Robe Iniesta. Letras muy poéticas y directas."
+    },
+    {
+      "id": 2,
+      "nombre": "Estopa",
+      "ciudad": "Cornellà de Llobregat",
+      "anioDebut": 1999,
+      "estilo": "rumba",
+      "activo": true,
+      "discos": ["Estopa", "Destrangis", "La calle es tuya"],
+      "notas": "Los hermanos Muñoz. Mezclan rumba y rock."
+    },
+    {
+      "id": 3,
+      "nombre": "Fito y Fitipaldis",
+      "ciudad": "Bilbao",
+      "anioDebut": 1998,
+      "estilo": "rock",
+      "activo": true,
+      "discos": ["Lo más lejos a tu lado", "Por la boca vive el pez", "Antes de que cuente diez"],
+      "notas": "Proyecto de Fito Cabrales, también cantante de Platero y Tú."
+    },
+    {
+      "id": 4,
+      "nombre": "Platero y Tú",
+      "ciudad": "Bilbao",
+      "anioDebut": 1991,
+      "estilo": "rock",
+      "activo": false,
+      "discos": ["Hay poco rock & roll", "7", "Correos"],
+      "notas": "Rock and roll clásico de los 90."
+    },
+    {
+      "id": 5,
+      "nombre": "Marea",
+      "ciudad": "Berriozar",
+      "anioDebut": 1999,
+      "estilo": "rock urbano",
+      "activo": true,
+      "discos": ["Revolcón", "Besos de perro", "Las aceras están llenas de piojos"],
+      "notas": "Liderado por Kutxi Romero."
+    },
+    {
+      "id": 6,
+      "nombre": "Barricada",
+      "ciudad": "Pamplona",
+      "anioDebut": 1983,
+      "estilo": "punk rock",
+      "activo": false,
+      "discos": ["Noche de rock&roll", "Balas blancas", "La araña"],
+      "notas": "Uno de los grupos más importantes del rock navarro."
+    },
+    {
+      "id": 7,
+      "nombre": "Los Suaves",
+      "ciudad": "Ourense",
+      "anioDebut": 1982,
+      "estilo": "heavy",
+      "activo": false,
+      "discos": ["Ese día piensa en mí", "Malas noticias", "Santa Compaña"],
+      "notas": "Rock gallego con Yosi al frente."
+    },
+    {
+      "id": 8,
+      "nombre": "Leño",
+      "ciudad": "Madrid",
+      "anioDebut": 1979,
+      "estilo": "rock urbano",
+      "activo": false,
+      "discos": ["Leño", "Más madera", "En directo"],
+      "notas": "El grupo de Rosendo antes de su carrera en solitario."
+    }
+  ]
+}
